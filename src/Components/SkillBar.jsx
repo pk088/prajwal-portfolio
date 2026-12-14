@@ -19,7 +19,7 @@ const SkillBar = (props) => {
                       pathColor: finalSkillData.styles.pathColor,
                       trailColor: "rgb(210,210,210)"
                     })}>
-                    <img src={finalSkillData.imgsrc} alt="dog" style={{width:"100px", height:"100px"}} />
+                    <img src={finalSkillData.imgsrc} alt="Logo" style={{width:"100px", height:"100px"}} />
                   </CircularProgressbarWithChildren>
                     <h4 className=' text-center mt-4 '>{finalSkillData.alt}</h4>
                 </div>

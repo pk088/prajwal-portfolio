@@ -13,7 +13,7 @@ const ProCard = (props) => {
                     <div className="card-body">
                         <h5 className="card-title">{props.projectData.title}</h5>
                         <p className="card-text">{props.projectData.desc}</p>
-                        <a href={props.projectData.path} target="_blank" className="btn btn-primary">Go to Project</a>
+                        <a href={props.projectData.path} target="_blank" className={ props.projectData.path ? "btn btn-primary": "btn btn-primary disabled"}> {props.projectData.path ? "Go to Project": "Live Soon"} </a>
                     </div>
                 </div>
             </div>

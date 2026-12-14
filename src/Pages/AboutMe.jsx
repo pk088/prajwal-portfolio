@@ -36,7 +36,7 @@ const AboutMe = () => {
 
   const SkillData = [
     {
-      percentage: 92,
+      percentage: 95,
       styles: {
         textColor: "red",
         pathColor: "#F16529",
@@ -46,7 +46,7 @@ const AboutMe = () => {
       alt: "HTML",
     },
     {
-      percentage: 90,
+      percentage: 95,
       styles: {
         textColor: "red",
         pathColor: "#2965F1",
@@ -57,7 +57,7 @@ const AboutMe = () => {
       alt: "CSS",
     },
     {
-      percentage: 85,
+      percentage: 90,
       styles: {
         textColor: "red",
         pathColor: "#FFDA3E",
@@ -68,7 +68,7 @@ const AboutMe = () => {
       alt: "JavaScript",
     },
     {
-      percentage: 80,
+      percentage: 85,
       styles: {
         textColor: "red",
         pathColor: "#01D0F7",
@@ -78,7 +78,7 @@ const AboutMe = () => {
       alt: "React",
     },
     {
-      percentage: 70,
+      percentage: 75,
       styles: {
         textColor: "red",
         pathColor: "#3C833A",
@@ -98,7 +98,7 @@ const AboutMe = () => {
       alt: "Express",
     },
     {
-      percentage: 65,
+      percentage: 70,
       styles: {
         textColor: "red",
         pathColor: "#7DCB3C",
@@ -108,7 +108,7 @@ const AboutMe = () => {
       alt: "MongoDB",
     },
     {
-      percentage: 30,
+      percentage: 60,
       styles: {
         textColor: "red",
         pathColor: "#363E54",
@@ -205,7 +205,7 @@ const AboutMe = () => {
                   IT Sector.
                    */}
                   A web developer with 3+ years of experience specializing in
-                  HTML5, CSS3, JavaScript, React and front-end development.
+                  MERN Full Stack, React Js, Node Js, HTML, CSS, JavaScript, TypeScript, React Native.
                   Adept at collaborating with dynamic teams to build
                   high-quality websites and identify opportunities to enhance
                   the user experience.
